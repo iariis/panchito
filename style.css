@@ -1,0 +1,56 @@
+body {
+  background: #79f6d2;
+
+  display: flex;           
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+  margin: 0;               
+  flex-direction: column;  
+}
+/* PAN */
+.pan {
+  width: 400px;
+  height: 80px;
+  background-color: #e1b984;
+  border-radius: 80px;
+  margin: 0 auto;
+}
+
+.arriba {
+  border-bottom: 10px solid #c49c6a;
+}
+
+.abajo {
+  border-top: 10px solid #c49c6a;
+}
+
+/* SALCHICHA */
+.salchicha {
+  width: 480px;
+  height: 70px;
+  background-color: #a62c2c;
+  border-radius: 80px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ADEREZOS */
+.salsa {
+  width: 90%;           
+  height: 12px;
+  border-radius: 10px;
+  position: absolute;   
+  left: 50%;            
+  transform: translateX(-50%); 
+}
+
+.ketchup {
+  background-color: #d62828;
+  top: 10px;            
+}
+
+.mostaza {
+  background-color: #ffcb05;
+  top: 28px;            
+}
